@@ -1,4 +1,7 @@
 # Yodamiitti Intune Management GUI Community Edition v1.0
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Advanced Powershell based GUI for Intune management
 
 ### Devices view
